@@ -2,7 +2,7 @@
 Install the "auto_rest_abc.hda" file first, then run the python code
 
 # Open USD View
-A wrapper arond the usdView command. Allows the user to pen and .usdc/.usda/.usd file with usdView within Houdini.
+A wrapper arond the usdView command. Allows the user to open and .usdc/.usda/.usd file with usdView within Houdini.
 
 # Set Timeline From Alembic File
 With an alembic archive node selected, run this code. It will update the scene timeline getting the start and end frames from the alembic file
