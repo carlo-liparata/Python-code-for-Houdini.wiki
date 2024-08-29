@@ -1,7 +1,7 @@
 # Create rest attribute for alembic
 Install the "auto_rest_abc.hda" file first, then run the python code
 
-#Open USD View
+# Open USD View
 A wrapper arond the usdView command. Allows the user to pen and .usdc/.usda/.usd file with usdView within Houdini.
 
 # Set Timeline From Alembic File
